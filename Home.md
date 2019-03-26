@@ -11,6 +11,8 @@ Added two M3 mounting holes to make it easier to mount.
 ## NOTE -HIGH CURRENT USE-
 The TPS61230A dissipates its heat via the ground plane. If you are using this where you drawing anything above 800mA i would suggest to mount a 10mm x 10mm or 14mm x 14mm adhesive heatsink to the bottom on the PCB. this will ensure proper heat dissipation in high current applications.
 
+As a precaution use 100uF capacitors on the input and output at high currents. 
+
 
 
 ## Specifications
